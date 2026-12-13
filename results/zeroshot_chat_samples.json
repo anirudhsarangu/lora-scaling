@@ -1,0 +1,352 @@
+[
+ {
+  "raw": "To determine how much money Janet makes at the farmers' market, we need to calculate the number of eggs she has left to sell after using some for herself and her friends, and then multiply that number by the selling price.\n\n**Step 1: Calculate the total number of eggs used daily.**\nJanet uses eggs for two purposes:\n1.  Breakfast: 3 eggs\n2.  Muffins: 4 eggs\n\nTotal eggs used = $3 + 4 = 7$ eggs.\n\n**Step 2: Calculate the number of eggs available for sale.**\nJanet's ducks lay 16 eggs per day.\nEggs for sale = Total eggs laid - Total eggs used\nEggs for sale = $16 - 7 = 9$ eggs.\n\n**Step 3: Calculate the total revenue.**\nShe sells the remaining eggs for $2 each.\nTotal revenue = Eggs for sale $\\times$ Price per egg\nTotal revenue = $9 \\times 2 = 18$ dollars.\n\n#### 18",
+  "pred": 18.0,
+  "gold": 18.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total number of bolts of fiber needed for the robe, let's break down the requirements step by step:\n\n1.  **Identify the amount of blue fiber:**\n    The problem states that the robe takes **2 bolts** of blue fiber.\n\n2.  **Calculate the amount of white fiber:**\n    The problem states that the robe takes \"half that much\" white fiber as blue fiber.\n    Calculation: $2 \\text{ bolts} / 2 = 1 \\text{ bolt}$.\n    So, the robe takes **1 bolt** of white fiber.\n\n3.  **Calculate the total amount of fiber:**\n    Add the bolts of blue fiber and the bolts of white fiber together.\n    Calculation: $2 \\text{ bolts (blue)} + 1 \\text{ bolt (white)} = 3 \\text{ bolts}$.\n\n#### 3",
+  "pred": 3.0,
+  "gold": 3.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find Josh's profit, we need to determine the total cost of the house and the final selling price after the value increase.\n\n**Step 1: Calculate the total initial investment.**\nJosh bought the house for $\\$80,000$ and spent $\\$50,000$ on repairs.\n$$ \\text{Total Cost} = \\text{Purchase Price} + \\text{Repairs} $$\n$$ \\text{Total Cost} = \\$80,000 + \\$50,000 = \\$130,000 $$\n\n**Step 2: Calculate the increase in value.**\nThe problem states that the repairs increased the value of the house by $150\\%$. This percentage applies to the original purchase price (the base value before repairs).\n$$ \\text{Value Increase} = \\text{Original Price} \\times 150\\% $$\n$$ \\text{Value Increase} = \\$80,000 \\times 1.50 = \\$120,000 $$\n\n**Step 3: Calculate the new value of the house.**\nThe new value is the original price plus the increase in value.\n$$ \\text{New Value} = \\text{Original Price} + \\text{Value Increase} $$\n$$ \\text{New Value} = \\$80,000 + \\$120,000 = \\$200,000 $$\n*(Alternatively, $80,000 \\times 2.5 = 200,000$)*\n\n**Step 4: Calculate the profit.**\nProfit is the difference between the final selling price (New Value) and the total cost incurred.\n$$ \\text{Profit} = \\text{New Value} - \\text{Total Cost} $$\n$$ \\text{Profit} = \\$200,000 - \\$130,000 = \\$70,000 $$\n\n#### 70000",
+  "pred": 70000.0,
+  "gold": 70000.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total number of meters James runs in a week, we can break the problem down into steps:\n\n1.  **Calculate the distance run in one session:**\n    James runs 3 sprints, and each sprint is 60 meters.\n    $3 \\text{ sprints} \\times 60 \\text{ meters/sprint} = 180 \\text{ meters per session}$.\n\n2.  **Calculate the total distance run in a week:**\n    James runs this session 3 times a week.\n    $180 \\text{ meters/session} \\times 3 \\text{ sessions/week} = 540 \\text{ meters}$.\n\nAlternatively, you can calculate the total number of sprints first:\n$3 \\text{ sprints/session} \\times 3 \\text{ sessions/week} = 9 \\text{ total sprints}$.\nThen multiply by the distance per sprint:\n$9 \\text{ sprints} \\times 60 \\text{ meters/sprint} = 540 \\text{ meters}$.\n\n#### 540",
+  "pred": 540.0,
+  "gold": 540.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the number of cups of feed needed for the final meal, we can break the problem down into logical steps:\n\n**Step 1: Calculate the total daily feed requirement for the entire flock.**\nWe know that Wendi has a flock of 20 chickens.\nEach chicken receives 3 cups of feed per day.\nTotal daily feed = (Number of chickens) $\\times$ (Feed per chicken)\nTotal daily feed = $20 \\times 3 = 60$ cups.\n\n**Step 2: Calculate the total feed already given in the morning and afternoon.**\nIn the morning, she gives 15 cups.\nIn the afternoon, she gives 25 cups.\nTotal feed given so far = $15 + 25 = 40$ cups.\n\n**Step 3: Determine the remaining feed needed for the final meal.**\nThe final meal amount is the total daily requirement minus the amount already fed.\nFinal meal = (Total daily feed) - (Total feed given so far)\nFinal meal = $60 - 40 = 20$ cups.\n\nAlternatively, we could calculate the feed per meal first:\nTotal daily feed per chicken = 3 cups.\nMeals per day = 3.\nSince the morning and afternoon meals are given as totals for the flock, let's look at the per-chicken distribution to verify consistency, though the total subtraction method is more direct.\nTotal needed: 60 cups.\nGiven: 40 cups.\nRemaining: 20 cups.\n\n#### 20",
+  "pred": 20.0,
+  "gold": 20.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total cost, let's break down the pricing structure and the number of glasses Kylar needs to buy.\n\n**1. Analyze the pricing pattern:**\n*   The first glass costs the full price: $\\$5$.\n*   Every second glass costs 60% of the full price.\n*   Calculation for the discounted price: $5 \\times 0.60 = \\$3$.\n\nSo, the pattern repeats every two glasses:\n*   Glass 1: $\\$5$\n*   Glass 2: $\\$3$\n*   Glass 3: $\\$5$\n*   Glass 4: $\\$3$\n*   ...and so on.\n\n**2. Determine the cost of one \"pair\" of glasses:**\nSince the pattern repeats every 2 glasses, we can calculate the cost for a set of 2 glasses:\n$$ \\text{Cost per pair} = \\$5 + \\$3 = \\$8 $$\n\n**3. Calculate how many pairs are in 16 glasses:**\nKylar wants to buy 16 glasses. We divide the total number of glasses by the number of glasses in a pair:\n$$ 16 \\div 2 = 8 \\text{ pairs} $$\n\n**4. Calculate the total cost:**\nSince there are exactly 8 pairs and no remaining single glass, we multiply the number of pairs by the cost per pair:\n$$ \\text{Total Cost} = 8 \\times \\$8 = \\$64 $$\n\nAlternatively, we can calculate it by summing the costs of odd and even positions:\n*   There are 8 odd-numbered glasses (1, 3, 5, ..., 15) at $\\$5$ each: $8 \\times 5 = \\$40$.\n*   There are 8 even-numbered glasses (2, 4, 6, ..., 16) at $\\$3$ each: $8 \\times 3 = \\$24$.\n*   Total: $\\$40 + \\$24 = \\$64$.\n\n#### 64",
+  "pred": 64.0,
+  "gold": 64.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total number of sheep, let's break down the information given for each city step by step:\n\n1.  **Find the number of sheep in Seattle:**\n    The problem states directly that Seattle has 20 sheep.\n    $$ \\text{Seattle} = 20 $$\n\n2.  **Find the number of sheep in Charleston:**\n    Charleston has 4 times as many sheep as Seattle.\n    $$ \\text{Charleston} = 4 \\times \\text{Seattle} $$\n    $$ \\text{Charleston} = 4 \\times 20 = 80 $$\n\n3.  **Find the number of sheep in Toulouse:**\n    Toulouse has twice as many sheep as Charleston.\n    $$ \\text{Toulouse} = 2 \\times \\text{Charleston} $$\n    $$ \\text{Toulouse} = 2 \\times 80 = 160 $$\n\n4.  **Calculate the total number of sheep:**\n    Add the number of sheep from all three cities together.\n    $$ \\text{Total} = \\text{Seattle} + \\text{Charleston} + \\text{Toulouse} $$\n    $$ \\text{Total} = 20 + 80 + 160 $$\n    $$ \\text{Total} = 260 $$\n\n#### 260",
+  "pred": 260.0,
+  "gold": 260.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total time it takes for Carla to download the file, we need to break the process down into stages: the initial download before the restart, the time spent on the restart/updates, and the full download required after the restart.\n\n**Step 1: Calculate the time taken for the initial download portion.**\nThe file size is 200 GB.\nThe download speed is 2 GB/minute.\nCarla downloads 40% of the way through before the interruption.\n\nFirst, calculate the amount of data downloaded in this first phase:\n$$ \\text{Data}_1 = 200 \\text{ GB} \\times 0.40 = 80 \\text{ GB} $$\n\nNext, calculate the time taken to download this 80 GB:\n$$ \\text{Time}_1 = \\frac{80 \\text{ GB}}{2 \\text{ GB/min}} = 40 \\text{ minutes} $$\n\n**Step 2: Account for the restart and update time.**\nThe problem states that Windows forces a restart which takes 20 minutes.\n$$ \\text{Time}_{\\text{restart}} = 20 \\text{ minutes} $$\n\n**Step 3: Calculate the time for the second download.**\nAfter the restart, Carla has to restart the download from the beginning. This means she must download the entire 200 GB file again.\n$$ \\text{Data}_2 = 200 \\text{ GB} $$\n\nCalculate the time required for this full download:\n$$ \\text{Time}_2 = \\frac{200 \\text{ GB}}{2 \\text{ GB/min}} = 100 \\text{ minutes} $$\n\n**Step 4: Calculate the total time.**\nAdd the time from all three stages together:\n$$ \\text{Total Time} = \\text{Time}_1 + \\text{Time}_{\\text{restart}} + \\text{Time}_2 $$\n$$ \\text{Total Time} = 40 \\text{ minutes} + 20 \\text{ minutes} + 100 \\text{ minutes} $$\n$$ \\text{Total Time} = 160 \\text{ minutes} $$\n\n#### 160",
+  "pred": 160.0,
+  "gold": 160.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find how far John is from home at the end of the 4 hours, we need to calculate his total displacement relative to his starting point (home). Let's define the direction away from home as positive and the direction towards home as negative.\n\n**Step 1: Calculate the distance John drove away from home initially.**\nJohn drives for 3 hours at a speed of 60 mph.\n$$ \\text{Distance}_{\\text{away}} = \\text{Speed} \\times \\text{Time} $$\n$$ \\text{Distance}_{\\text{away}} = 60 \\text{ mph} \\times 3 \\text{ hours} = 180 \\text{ miles} $$\nAt this point, John is 180 miles away from home.\n\n**Step 2: Analyze the return trip segments.**\nJohn turns around to go home. The total time spent trying to return is 4 hours. We break this down into three segments:\n\n*   **Segment A: Standstill traffic**\n    Time = 2 hours.\n    Speed = 0 mph.\n    $$ \\text{Distance}_A = 0 \\text{ mph} \\times 2 \\text{ hours} = 0 \\text{ miles} $$\n    Distance from home remains 180 miles.\n\n*   **Segment B: Driving at 30 mph**\n    Time = 0.5 hours (half-hour).\n    Speed = 30 mph.\n    $$ \\text{Distance}_B = 30 \\text{ mph} \\times 0.5 \\text{ hours} = 15 \\text{ miles} $$\n    Since he is driving towards home, he reduces his distance from home by 15 miles.\n    Current distance from home = $180 - 15 = 165$ miles.\n\n*   **Segment C: Driving at 80 mph**\n    Total time available for the return trip is 4 hours.\n    Time used so far = 2 hours (standstill) + 0.5 hours (30 mph) = 2.5 hours.\n    Remaining time = $4 - 2.5 = 1.5$ hours.\n    Speed = 80 mph.\n    $$ \\text{Distance}_C = 80 \\text{ mph} \\times 1.5 \\text{ hours} = 120 \\text{ miles} $$\n    He reduces his distance from home by another 120 miles.\n    Current distance from home = $165 - 120 = 45$ miles.\n\n**Step 3: Calculate the final position.**\nAlternatively, we can sum the net displacement:\n$$ \\text{Total Displacement} = (\\text{Distance Away}) - (\\text{Distance Towards Home}) $$\n$$ \\text{Distance Away} = 180 \\text{ miles} $$\n$$ \\text{Distance Towards Home} = 0 + 15 + 120 = 135 \\text{ miles} $$\n$$ \\text{Final Distance} = 180 - 135 = 45 \\text{ miles} $$\n\nJohn is 45 miles away from home.\n\n#### 45",
+  "pred": 45.0,
+  "gold": 45.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To calculate Eliza's total earnings for the week, we need to break down her work hours into regular hours and overtime hours, then calculate the pay for each portion.\n\n**Step 1: Calculate earnings for regular hours.**\nEliza works 40 regular hours at a rate of $10 per hour.\n$$ \\text{Regular Pay} = 40 \\text{ hours} \\times \\$10/\\text{hour} = \\$400 $$\n\n**Step 2: Calculate the overtime hourly rate.**\nOvertime is paid at 1.2 times her regular hourly rate.\n$$ \\text{Overtime Rate} = 1.2 \\times \\$10/\\text{hour} = \\$12/\\text{hour} $$\n\n**Step 3: Calculate the number of overtime hours.**\nEliza worked a total of 45 hours. The first 40 are regular, so the remaining hours are overtime.\n$$ \\text{Overtime Hours} = 45 \\text{ total hours} - 40 \\text{ regular hours} = 5 \\text{ hours} $$\n\n**Step 4: Calculate earnings for overtime hours.**\n$$ \\text{Overtime Pay} = 5 \\text{ hours} \\times \\$12/\\text{hour} = \\$60 $$\n\n**Step 5: Calculate total earnings.**\nAdd the regular pay and the overtime pay together.\n$$ \\text{Total Earnings} = \\$400 + \\$60 = \\$460 $$\n\n#### 460",
+  "pred": 460.0,
+  "gold": 460.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total number of downloads over the three months, let's break down the problem month by month.\n\n**Step 1: Calculate the downloads in the first month.**\nThe problem states that the program had 60 downloads in the first month.\n*   Month 1 Downloads = 60\n\n**Step 2: Calculate the downloads in the second month.**\nThe number of downloads in the second month was three times as many as the first month.\n*   Month 2 Downloads = $60 \\times 3 = 180$\n\n**Step 3: Calculate the downloads in the third month.**\nThe downloads were reduced by 30% in the third month compared to the second month.\nFirst, calculate the reduction amount:\n*   Reduction = $180 \\times 0.30 = 54$\nNow, subtract the reduction from the second month's total to get the third month's total:\n*   Month 3 Downloads = $180 - 54 = 126$\n*(Alternatively, you can calculate $180 \\times (1 - 0.30) = 180 \\times 0.70 = 126$)*\n\n**Step 4: Calculate the total downloads over the three months.**\nAdd the downloads from all three months together:\n*   Total = Month 1 + Month 2 + Month 3\n*   Total = $60 + 180 + 126$\n*   Total = $240 + 126$\n*   Total = $366$\n\n#### 366",
+  "pred": 366.0,
+  "gold": 366.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total cost, we need to calculate the cost for each type of pastry separately and then sum them up.\n\n**Step 1: Calculate the cost of the donuts.**\nToula bought 3 dozen donuts at $68 per dozen.\n$$3 \\times 68 = 204$$\nThe cost for the donuts is $204.\n\n**Step 2: Calculate the cost of the mini cupcakes.**\nToula bought 2 dozen mini cupcakes at $80 per dozen.\n$$2 \\times 80 = 160$$\nThe cost for the mini cupcakes is $160.\n\n**Step 3: Calculate the cost of the mini cheesecakes.**\nToula bought 6 dozen mini cheesecakes at $55 per dozen.\n$$6 \\times 55 = 330$$\nThe cost for the mini cheesecakes is $330.\n\n**Step 4: Calculate the total cost.**\nAdd the costs from all three items together:\n$$204 + 160 + 330$$\n$$204 + 160 = 364$$\n$$364 + 330 = 694$$\n\nThe total cost is $694.\n\n#### 694",
+  "pred": 694.0,
+  "gold": 694.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To determine how many years it will take for Carlos to start earning money on the lemon tree, we need to calculate the annual profit and then determine how long it takes to cover the initial planting cost.\n\n**Step 1: Calculate the annual revenue from selling lemons.**\nThe tree produces 7 lemons per year, and each lemon sells for $1.50.\n$$ \\text{Annual Revenue} = 7 \\text{ lemons} \\times \\$1.50/\\text{lemon} = \\$10.50 $$\n\n**Step 2: Calculate the annual operating cost.**\nIt costs $3 per year to water and feed the tree.\n$$ \\text{Annual Cost} = \\$3.00 $$\n\n**Step 3: Calculate the annual profit.**\nProfit is the revenue minus the operating costs.\n$$ \\text{Annual Profit} = \\text{Annual Revenue} - \\text{Annual Cost} $$\n$$ \\text{Annual Profit} = \\$10.50 - \\$3.00 = \\$7.50 $$\n\n**Step 4: Determine the number of years to break even.**\nCarlos needs to earn enough profit to cover the initial planting cost of $90. We divide the initial cost by the annual profit.\n$$ \\text{Years} = \\frac{\\text{Initial Cost}}{\\text{Annual Profit}} $$\n$$ \\text{Years} = \\frac{90}{7.50} $$\n\nTo solve this division:\n$$ 90 \\div 7.5 = 900 \\div 75 $$\n$$ 900 \\div 75 = 12 $$\n\nIt will take exactly 12 years for the total profit ($12 \\times \\$7.50 = \\$90$) to equal the initial investment. After 12 years, he has recovered his costs and starts earning net profit.\n\n#### 12",
+  "pred": 12.0,
+  "gold": 13.0,
+  "correct": false,
+  "has_format": true
+ },
+ {
+  "raw": "To find out how many vacuum cleaners Melanie started with, we can work backward from the final number she has left.\n\n**Step 1: Determine the number of vacuum cleaners before the orange house.**\nMelanie sold half of what was left at the orange house and had 5 remaining.\nLet $x$ be the number of vacuum cleaners she had before visiting the orange house.\nSince she sold half, the other half is what she has left.\n$$ \\frac{1}{2}x = 5 $$\n$$ x = 5 \\times 2 = 10 $$\nSo, she had 10 vacuum cleaners before visiting the orange house.\n\n**Step 2: Determine the number of vacuum cleaners before the red house.**\nBefore the orange house, she had 10. We know she sold 2 to the red house to get to that number.\nLet $y$ be the number of vacuum cleaners she had before visiting the red house.\n$$ y - 2 = 10 $$\n$$ y = 10 + 2 = 12 $$\nSo, she had 12 vacuum cleaners before visiting the red house.\n\n**Step 3: Determine the starting number of vacuum cleaners.**\nBefore the red house, she had 12. We know she sold a third of her total stock at the green house to get to that number.\nLet $z$ be the starting number of vacuum cleaners.\nShe sold $\\frac{1}{3}z$ at the green house, leaving $\\frac{2}{3}z$.\n$$ \\frac{2}{3}z = 12 $$\nTo solve for $z$, multiply both sides by $\\frac{3}{2}$:\n$$ z = 12 \\times \\frac{3}{2} $$\n$$ z = 6 \\times 3 $$\n$$ z = 18 $$\n\n**Verification:**\n1.  **Start:** 18 vacuum cleaners.\n2.  **Green House:** She sells $\\frac{1}{3}$ of 18, which is 6. Remaining: $18 - 6 = 12$.\n3.  **Red House:** She sells 2 more. Remaining: $12 - 2 = 10$.\n4.  **Orange House:** She sells half of what is left ($\\frac{1}{2}$ of 10), which is 5. Remaining: $10 - 5 = 5$.\n5.  **Final Count:** 5 vacuum cleaners. This matches the problem statement.\n\n#### 18",
+  "pred": 18.0,
+  "gold": 18.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the percentage of students who enrolled in hip-hop dance, let's break down the problem step by step based on the total number of students.\n\n**Step 1: Determine the number of students in contemporary dance.**\nThe total number of students is 20.\n20% of the students enrolled in contemporary dance.\nCalculation: $20 \\times 0.20 = 4$ students.\n\n**Step 2: Determine the number of remaining students.**\nSubtract the contemporary dance students from the total.\nCalculation: $20 - 4 = 16$ students remaining.\n\n**Step 3: Determine the number of students in jazz dance.**\n25% of the *remaining* students enrolled in jazz dance.\nCalculation: $16 \\times 0.25 = 4$ students.\n\n**Step 4: Determine the number of students in hip-hop dance.**\nThe rest of the students enrolled in hip-hop dance.\nSubtract the jazz dance students from the remaining students (after contemporary).\nCalculation: $16 - 4 = 12$ students.\n\n**Step 5: Calculate the percentage of the entire class that enrolled in hip-hop dance.**\nWe have 12 students in hip-hop out of a total of 20 students.\nPercentage formula: $(\\text{Part} / \\text{Whole}) \\times 100$\nCalculation: $(12 / 20) \\times 100$\n$12 / 20 = 0.6$\n$0.6 \\times 100 = 60\\%$\n\nAlternatively, we can calculate using percentages directly:\n1. Contemporary: 20%\n2. Remaining: $100\\% - 20\\% = 80\\%$\n3. Jazz: 25% of the remaining 80% = $0.25 \\times 80\\% = 20\\%$\n4. Hip-hop: $100\\% - (\\text{Contemporary} + \\text{Jazz}) = 100\\% - (20\\% + 20\\%) = 60\\%$\n\nBoth methods yield 60%.\n\n#### 60",
+  "pred": 60.0,
+  "gold": 60.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To determine the maximum profit the merchant can make, we need to calculate the potential profit for each purchase plan based on the projected market increases and then compare the two results.\n\n**Step 1: Calculate the profit for the jewelry purchase plan.**\n*   **Initial Investment:** $5,000\n*   **Projected Market Increase:** 2.5%\n*   **Calculation:**\n    $$ \\text{Profit}_{\\text{jewelry}} = \\$5,000 \\times 0.025 $$\n    $$ \\text{Profit}_{\\text{jewelry}} = \\$125 $$\n\n**Step 2: Calculate the profit for the electronic gadgets purchase plan.**\n*   **Initial Investment:** $8,000\n*   **Projected Market Increase:** 1.2%\n*   **Calculation:**\n    $$ \\text{Profit}_{\\text{gadgets}} = \\$8,000 \\times 0.012 $$\n    $$ \\text{Profit}_{\\text{gadgets}} = \\$96 $$\n\n**Step 3: Compare the profits to maximize gain.**\n*   Profit from Jewelry: $125\n*   Profit from Gadgets: $96\n\nSince $125 is greater than $96, the merchant should choose the jewelry purchase plan to maximize profit.\n\n**Conclusion:**\nThe maximum profit achievable at the end of the month is $125.\n\n#### 125",
+  "pred": 125.0,
+  "gold": 125.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total distance covered by each train, we need to sum the distances traveled on each day.\n\n**Step 1: Identify the distance traveled on Day 1.**\nThe problem states that both trains travel westward for 80 miles.\nDistance on Day 1 = 80 miles.\n\n**Step 2: Identify the distance traveled on Day 2.**\nThe problem states that the next day, both trains travel northward for 150 miles.\nDistance on Day 2 = 150 miles.\n\n**Step 3: Calculate the total distance.**\nSince distance is a scalar quantity (it only has magnitude and not direction), we simply add the distances from both days together. The change in direction (from west to north) does not affect the total distance calculation, only the displacement would require vector addition.\n\nTotal Distance = Distance on Day 1 + Distance on Day 2\nTotal Distance = 80 miles + 150 miles\nTotal Distance = 230 miles\n\nBoth trains cover the same total distance.\n\n#### 230",
+  "pred": 230.0,
+  "gold": 230.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find Jill's annual salary, we need to calculate her earnings from each job separately and then sum them up.\n\n**Step 1: Calculate annual earnings as a teacher.**\n*   Hourly rate: $20\n*   Hours per week: 35\n*   Weeks per year: 50\n*   Weekly earnings as a teacher = $20 \\times 35 = \\$700$\n*   Annual earnings as a teacher = $\\$700 \\times 50 = \\$35,000$\n\n**Step 2: Calculate annual earnings as a cheerleading coach.**\n*   Hourly rate: $30\n*   Hours per week: 15\n*   Weeks per year: 50\n*   Weekly earnings as a coach = $30 \\times 15 = \\$450$\n*   Annual earnings as a coach = $\\$450 \\times 50 = \\$22,500$\n\n**Step 3: Calculate total annual salary.**\n*   Total Salary = Annual earnings as a teacher + Annual earnings as a coach\n*   Total Salary = $\\$35,000 + \\$22,500 = \\$57,500$\n\n#### 57500",
+  "pred": 57500.0,
+  "gold": 57500.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To solve this problem, we need to calculate the total number of eggs Claire eats and then convert that number into dozens.\n\n**Step 1: Calculate the number of eggs eaten per day.**\nClaire makes a 3-egg omelet every morning.\nEggs per day = 3\n\n**Step 2: Calculate the number of days in 4 weeks.**\nThere are 7 days in one week.\nTotal days = 4 weeks $\\times$ 7 days/week = 28 days\n\n**Step 3: Calculate the total number of eggs eaten in 4 weeks.**\nTotal eggs = Eggs per day $\\times$ Total days\nTotal eggs = 3 eggs/day $\\times$ 28 days = 84 eggs\n\n**Step 4: Convert the total number of eggs into dozens.**\nOne dozen equals 12 items.\nDozens = Total eggs / 12\nDozens = 84 / 12 = 7\n\nClaire will eat 7 dozens of eggs in 4 weeks.\n\n#### 7",
+  "pred": 7.0,
+  "gold": 7.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the speed Marissa needs to walk the remaining distance, we will break the problem down into steps involving total distance, total time, and the specific requirements for the final segment.\n\n**Step 1: Determine the total distance and the target total time.**\n*   The total length of the trail is given as **12 miles**.\n*   Marissa wants her average speed to be **4 miles per hour**.\n*   Using the formula $\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}}$, we calculate the total time required:\n    $$ \\text{Total Time} = \\frac{12 \\text{ miles}}{4 \\text{ mph}} = 3 \\text{ hours} $$\n\n**Step 2: Calculate the time already spent.**\n*   She walked the first 4 miles in **1 hour**.\n*   She walked the next 2 miles in **1 hour**.\n*   Total time spent so far:\n    $$ 1 \\text{ hour} + 1 \\text{ hour} = 2 \\text{ hours} $$\n\n**Step 3: Determine the remaining distance and remaining time.**\n*   **Remaining Distance**:\n    $$ \\text{Total Distance} - (\\text{Distance}_1 + \\text{Distance}_2) = 12 - (4 + 2) = 12 - 6 = 6 \\text{ miles} $$\n*   **Remaining Time**:\n    $$ \\text{Total Time Required} - \\text{Time Spent} = 3 \\text{ hours} - 2 \\text{ hours} = 1 \\text{ hour} $$\n\n**Step 4: Calculate the required speed for the remaining distance.**\n*   We need to cover the remaining 6 miles in the remaining 1 hour.\n*   Using the formula $\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}$:\n    $$ \\text{Required Speed} = \\frac{6 \\text{ miles}}{1 \\text{ hour}} = 6 \\text{ mph} $$\n\nMarissa needs to walk the remaining distance at a speed of 6 miles per hour.\n\n#### 6",
+  "pred": 6.0,
+  "gold": 6.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total amount of water in the remaining mixture, let's break down the problem step by step.\n\n**Step 1: Calculate the amount of water in the original orange drink.**\n*   Total volume of orange drink = 10 liters.\n*   Fraction of water = $\\frac{2}{3}$.\n*   Amount of water = $10 \\times \\frac{2}{3} = \\frac{20}{3}$ liters.\n\n**Step 2: Calculate the amount of water in the original pineapple drink.**\n*   Total volume of pineapple drink = 15 liters.\n*   Fraction of water = $\\frac{3}{5}$.\n*   Amount of water = $15 \\times \\frac{3}{5} = 3 \\times 3 = 9$ liters.\n\n**Step 3: Account for the spilled orange drink.**\n*   The problem states that 1 liter of the *orange drink* is spilled.\n*   Since the orange drink is a mixture, the spilled portion contains water and orange concentrate in the same ratio as the original ($\\frac{2}{3}$ water).\n*   Amount of water spilled = $1 \\text{ liter} \\times \\frac{2}{3} = \\frac{2}{3}$ liters.\n*   Amount of orange drink remaining = $10 - 1 = 9$ liters.\n\n**Step 4: Calculate the remaining water in the orange drink.**\n*   Remaining water = (Original water in orange) - (Spilled water)\n*   Remaining water = $\\frac{20}{3} - \\frac{2}{3} = \\frac{18}{3} = 6$ liters.\n*   *Alternative check*: The remaining 9 liters of orange drink still has $\\frac{2}{3}$ water. $9 \\times \\frac{2}{3} = 6$ liters. This matches.\n\n**Step 5: Calculate the total water in the final mixture.**\n*   The final mixture consists of the remaining orange drink and the entire pineapple drink (since no pineapple was spilled).\n*   Water from remaining orange drink = 6 liters.\n*   Water from pineapple drink = 9 liters.\n*   Total water = $6 + 9 = 15$ liters.\n\n**Step 6: Verify the total volume.**\n*   Remaining orange drink volume = 9 liters.\n*   Pineapple drink volume = 15 liters.\n*   Total volume = $9 + 15 = 24$ liters.\n*   This matches the \"remaining 24 liters\" mentioned in the problem statement.\n\nThe total amount of water is 15 liters.\n\n#### 15",
+  "pred": 15.0,
+  "gold": 15.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To solve this problem, we need to determine the current ages of Raymond and his son based on the information provided about Samantha.\n\n**Step 1: Determine Raymond's current age.**\nWe know that Raymond and Samantha are cousins and Raymond was born 6 years before Samantha.\n*   Samantha's current age = 31.\n*   Since Raymond is older by 6 years:\n    $$ \\text{Raymond's Age} = 31 + 6 = 37 $$\n\n**Step 2: Determine the age of Raymond's son.**\nRaymond had a son at the age of 23.\n*   Raymond's current age = 37.\n*   The son's current age is the difference between Raymond's current age and the age he was when the son was born:\n    $$ \\text{Son's Age} = 37 - 23 = 14 $$\n\n**Step 3: Calculate how many years ago the son was born.**\nThe number of years ago the son was born is equal to his current age.\n*   Since the son is currently 14 years old, he was born 14 years ago.\n\n#### 14",
+  "pred": 14.0,
+  "gold": 14.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total number of DVDs Billy sold on Tuesday, let's break down the sales by group of customers:\n\n1.  **First group:** The first 3 customers bought 1 DVD each.\n    *   Calculation: $3 \\text{ customers} \\times 1 \\text{ DVD/customer} = 3 \\text{ DVDs}$.\n\n2.  **Second group:** The next 2 customers bought 2 DVDs each.\n    *   Calculation: $2 \\text{ customers} \\times 2 \\text{ DVDs/customer} = 4 \\text{ DVDs}$.\n\n3.  **Third group:** The last 3 customers bought 0 DVDs each.\n    *   Calculation: $3 \\text{ customers} \\times 0 \\text{ DVDs/customer} = 0 \\text{ DVDs}$.\n\nNow, sum the DVDs from all groups:\n$$3 + 4 + 0 = 7$$\n\nBilly sold a total of 7 DVDs.\n\n#### 7",
+  "pred": 7.0,
+  "gold": 7.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find out how many centimeters shorter the candle will be, we need to determine the total time the candle burned and then multiply that by the rate at which it melts.\n\n**Step 1: Calculate the duration of burning.**\nThe candle burns from 1:00 PM to 5:00 PM.\nTo find the number of hours, subtract the start time from the end time:\n$$5:00 \\text{ PM} - 1:00 \\text{ PM} = 4 \\text{ hours}$$\n\n**Step 2: Calculate the total length melted.**\nThe problem states that the candle melts by 2 centimeters every hour.\nWe multiply the duration (in hours) by the melting rate (in cm/hour):\n$$4 \\text{ hours} \\times 2 \\text{ cm/hour} = 8 \\text{ cm}$$\n\nSo, the candle will be 8 centimeters shorter.\n\n#### 8",
+  "pred": 8.0,
+  "gold": 8.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the original price of the book, we can follow these steps:\n\n1.  **Understand the relationship between the sale price and the discount:**\n    The book was sold for $19.50 after a 25% discount. This means the sale price represents $100\\% - 25\\% = 75\\%$ of the original price.\n\n2.  **Set up the equation:**\n    Let $P$ be the original price.\n    $$0.75 \\times P = 19.50$$\n\n3.  **Solve for $P$:**\n    To isolate $P$, divide both sides of the equation by 0.75:\n    $$P = \\frac{19.50}{0.75}$$\n\n4.  **Perform the calculation:**\n    It can be helpful to convert the decimal to a fraction to make the division easier:\n    $$0.75 = \\frac{3}{4}$$\n    $$P = 19.50 \\div \\frac{3}{4}$$\n    $$P = 19.50 \\times \\frac{4}{3}$$\n    \n    First, divide 19.50 by 3:\n    $$19.50 / 3 = 6.50$$\n    \n    Then, multiply by 4:\n    $$6.50 \\times 4 = 26.00$$\n\n    Alternatively, using decimals directly:\n    $$19.50 / 0.75 = 1950 / 75$$\n    $$1950 / 75 = 26$$\n\nThe original price of the book was $26.00.\n\n#### 26",
+  "pred": 26.0,
+  "gold": 26.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the number of pizza boxes Marie ordered, we need to calculate the total cost of the known items, subtract that from the total amount paid, and then divide the remaining amount by the cost of one pizza box.\n\n**Step 1: Calculate the cost of the chicken meal.**\nMarie ordered 1 chicken meal at $12.\nCost = $1 \\times 12 = \\$12$\n\n**Step 2: Calculate the cost of the milk.**\nMarie ordered 5 packs of milk at $3 each.\nCost = $5 \\times 3 = \\$15$\n\n**Step 3: Calculate the cost of the apples.**\nMarie ordered 4 apples at $1.50 each.\nCost = $4 \\times 1.50 = \\$6$\n\n**Step 4: Calculate the total cost of the known items.**\nTotal known cost = Cost of chicken + Cost of milk + Cost of apples\nTotal known cost = $12 + 15 + 6 = \\$33$\n\n**Step 5: Determine the amount spent on pizza.**\nMarie paid a total of $50.\nAmount for pizza = Total paid - Total known cost\nAmount for pizza = $50 - 33 = \\$17$\n\n**Step 6: Calculate the number of pizza boxes.**\nEach box of pizza costs $8.50.\nNumber of boxes = Amount for pizza / Cost per box\nNumber of boxes = $17 / 8.50$\nNumber of boxes = $2$\n\nMarie ordered 2 boxes of pizza.\n\n#### 2",
+  "pred": 2.0,
+  "gold": 2.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total amount Mishka spent, we need to calculate the cost for each category of clothing and then sum them up.\n\n**Step 1: Calculate the total cost of the shorts.**\nMishka bought 3 pairs of shorts, and each pair costs $16.50.\n$$3 \\times 16.50 = 49.50$$\nThe total cost for the shorts is $49.50.\n\n**Step 2: Calculate the total cost of the pants.**\nMishka bought 3 pairs of pants, and each pair costs $22.50.\n$$3 \\times 22.50 = 67.50$$\nThe total cost for the pants is $67.50.\n\n**Step 3: Calculate the total cost of the shoes.**\nMishka bought 3 pairs of shoes, and each pair costs $42.\n$$3 \\times 42 = 126$$\nThe total cost for the shoes is $126.00.\n\n**Step 4: Calculate the total spending.**\nAdd the totals from the three categories together:\n$$49.50 + 67.50 + 126.00$$\n\nFirst, add the shorts and pants:\n$$49.50 + 67.50 = 117.00$$\n\nThen, add the shoes:\n$$117.00 + 126.00 = 243.00$$\n\nMishka spent a total of $243.\n\n#### 243",
+  "pred": 243.0,
+  "gold": 243.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find out how much Cynthia will spend on ice cream after 60 days, we can break the problem down into the following steps:\n\n**Step 1: Calculate the total number of servings needed.**\nCynthia eats one serving every night for 60 days.\n$$1 \\text{ serving/day} \\times 60 \\text{ days} = 60 \\text{ servings}$$\n\n**Step 2: Calculate the number of cartons required.**\nEach carton contains 15 servings. We need to divide the total servings by the number of servings per carton to find out how many cartons she needs to buy.\n$$60 \\text{ servings} / 15 \\text{ servings/carton} = 4 \\text{ cartons}$$\n\n**Step 3: Calculate the total cost.**\nEach carton costs $\\$4.00$. Since she needs 4 cartons, we multiply the number of cartons by the cost per carton.\n$$4 \\text{ cartons} \\times \\$4.00/\\text{carton} = \\$16.00$$\n\nCynthia will spend $\\$16.00$ on ice cream.\n\n#### 16",
+  "pred": 16.0,
+  "gold": 16.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the distance Henry traveled between his first and second stops, let's break down the trip step by step:\n\n1.  **Identify the total distance of the trip:**\n    The total length of the bike trip is 60 miles.\n\n2.  **Determine the location of the first stop:**\n    Henry made his first stop after traveling 20 miles from the start.\n    *   Location of Stop 1 = 20 miles.\n\n3.  **Determine the location of the second stop:**\n    His second stop was 15 miles before the end of the trip.\n    Since the total trip is 60 miles, we subtract the remaining distance (15 miles) from the total to find the distance from the start.\n    *   Location of Stop 2 = Total Distance - Distance to end\n    *   Location of Stop 2 = $60 - 15 = 45$ miles.\n\n4.  **Calculate the distance between the two stops:**\n    Now we find the difference between the location of the second stop and the location of the first stop.\n    *   Distance between stops = Location of Stop 2 - Location of Stop 1\n    *   Distance between stops = $45 - 20 = 25$ miles.\n\n#### 25",
+  "pred": 25.0,
+  "gold": 25.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the cost of the boots, let's break down the information given in the problem step by step.\n\n**Step 1: Determine the cost of the first pair of high heels.**\nThe problem states that one pair of heels costs $\\$33$.\n$$ \\text{Cost of Heel 1} = \\$33 $$\n\n**Step 2: Determine the cost of the second pair of high heels.**\nThe problem states that the other pair of heels costs twice as much as the first pair.\n$$ \\text{Cost of Heel 2} = 2 \\times \\$33 = \\$66 $$\n\n**Step 3: Calculate the total cost of the two pairs of high heels.**\nAdd the cost of the first pair and the second pair together.\n$$ \\text{Total Cost of Heels} = \\$33 + \\$66 = \\$99 $$\n\n**Step 4: Determine the cost of the boots.**\nThe problem states that the two pairs of high heels together cost five dollars less than the boots. This can be written as an equation where $B$ is the cost of the boots:\n$$ \\text{Total Cost of Heels} = B - 5 $$\nSubstitute the total cost of the heels we calculated:\n$$ 99 = B - 5 $$\n\nTo solve for $B$, add 5 to both sides of the equation:\n$$ B = 99 + 5 $$\n$$ B = 104 $$\n\nSo, the boots cost $\\$104$.\n\n#### 104",
+  "pred": 104.0,
+  "gold": 104.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find Allen's age 10 years from now, we will follow these steps:\n\n**Step 1: Define the variables based on the ratio.**\nLet the common multiplier for the ratio be $x$.\nSince the ratio of Darrell's age to Allen's age is $7:11$, we can express their current ages as:\n*   Darrell's age = $7x$\n*   Allen's age = $11x$\n\n**Step 2: Set up an equation using the total age.**\nThe problem states that the sum of their current ages is 162.\n$$7x + 11x = 162$$\n\n**Step 3: Solve for $x$.**\nCombine the like terms:\n$$18x = 162$$\n\nDivide both sides by 18:\n$$x = \\frac{162}{18}$$\n$$x = 9$$\n\n**Step 4: Calculate Allen's current age.**\nSubstitute the value of $x$ back into the expression for Allen's age:\n$$\\text{Allen's current age} = 11x = 11 \\times 9 = 99$$\n\n**Step 5: Calculate Allen's age 10 years from now.**\nAdd 10 to Allen's current age:\n$$\\text{Allen's future age} = 99 + 10 = 109$$\n\n#### 109",
+  "pred": 109.0,
+  "gold": 109.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the average guess, we first need to determine the value of each friend's guess based on the information provided.\n\n**Step 1: Identify the first guess.**\nThe first friend says there are **80** jelly beans.\n$G_1 = 80$\n\n**Step 2: Calculate the second guess.**\nThe second friend says \"20 more than half the first one\".\nFirst, find half of the first guess: $80 / 2 = 40$.\nThen, add 20 to that result: $40 + 20 = 60$.\n$G_2 = 60$\n\n**Step 3: Calculate the third guess.**\nThe third friend says \"25% more than the first one\".\nFirst, find 25% of the first guess: $0.25 \\times 80 = 20$.\nThen, add this amount to the first guess: $80 + 20 = 100$.\nAlternatively, multiplying by 1.25 gives: $80 \\times 1.25 = 100$.\n$G_3 = 100$\n\n**Step 4: Calculate the average of the three guesses.**\nThe formula for the average is the sum of the guesses divided by the number of guesses.\nSum $= G_1 + G_2 + G_3$\nSum $= 80 + 60 + 100 = 240$\n\nNumber of guesses $= 3$\n\nAverage $= 240 / 3 = 80$\n\n#### 80",
+  "pred": 80.0,
+  "gold": 80.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total number of hours John spends taking care of the dogs per week, we can break the problem down into steps:\n\n**Step 1: Calculate the daily time spent per dog.**\nThe problem states that each dog takes 0.5 hours a day.\n\n**Step 2: Calculate the total daily time for all dogs.**\nJohn has 10 dogs.\n$$10 \\text{ dogs} \\times 0.5 \\text{ hours/dog} = 5 \\text{ hours/day}$$\n\n**Step 3: Calculate the total weekly time.**\nThere are 7 days in a week.\n$$5 \\text{ hours/day} \\times 7 \\text{ days/week} = 35 \\text{ hours/week}$$\n\n#### 35",
+  "pred": 35.0,
+  "gold": 35.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the number of gold coins Gretchen has, we can set up a system of algebraic equations based on the information provided.\n\n**Step 1: Define variables**\nLet $g$ be the number of gold coins.\nLet $s$ be the number of silver coins.\n\n**Step 2: Translate the statements into equations**\n1. \"Gretchen has 110 coins.\"\n   $$g + s = 110$$\n\n2. \"There are 30 more gold coins than silver coins.\"\n   $$g = s + 30$$\n\n**Step 3: Solve the system of equations**\nWe can substitute the value of $g$ from the second equation into the first equation:\n$$(s + 30) + s = 110$$\n\nCombine like terms:\n$$2s + 30 = 110$$\n\nSubtract 30 from both sides:\n$$2s = 80$$\n\nDivide by 2:\n$$s = 40$$\n\nSo, there are 40 silver coins.\n\n**Step 4: Calculate the number of gold coins**\nNow substitute the value of $s$ back into the equation for gold coins ($g = s + 30$):\n$$g = 40 + 30$$\n$$g = 70$$\n\n**Step 5: Verify the answer**\n- Total coins: $70 \\text{ (gold)} + 40 \\text{ (silver)} = 110$. (Correct)\n- Difference: $70 - 40 = 30$. There are 30 more gold coins than silver. (Correct)\n\nGretchen has 70 gold coins.\n\n#### 70",
+  "pred": 70.0,
+  "gold": 70.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find out how many jewels Siobhan has, let's break down the information given step by step:\n\n1.  **Find Raymond's number of jewels:**\n    The problem states that Raymond has 40 jewels.\n    $$R = 40$$\n\n2.  **Calculate half of Raymond's jewels:**\n    We need to find half of Raymond's total.\n    $$\\frac{40}{2} = 20$$\n\n3.  **Find Aaron's number of jewels:**\n    The problem states that Aaron has 5 more jewels than half of Raymond's jewels.\n    $$A = 20 + 5 = 25$$\n    So, Aaron has 25 jewels.\n\n4.  **Find Siobhan's number of jewels:**\n    The problem states that Siobhan has 2 fewer jewels than Aaron.\n    $$S = A - 2$$\n    $$S = 25 - 2 = 23$$\n\nSiobhan has 23 jewels.\n\n#### 23",
+  "pred": 23.0,
+  "gold": 23.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total number of points Mike scored, we need to calculate the points scored in each 20-minute interval and then sum them up.\n\n**Step 1: Determine the points scored in the first 20 minutes.**\nThe problem states that in the first 20 minutes, Mike scores 4 points.\nPoints (First 20 mins) = 4\n\n**Step 2: Calculate the points scored in the second 20 minutes.**\nIn the second 20 minutes, he scores 25% more points than he did in the first 20 minutes.\nFirst, calculate 25% of the points scored in the first interval:\n$25\\% \\text{ of } 4 = 0.25 \\times 4 = 1$ point.\n\nNext, add this increase to the original amount to find the total for the second interval:\nPoints (Second 20 mins) = $4 + 1 = 5$ points.\n\n**Step 3: Calculate the total points.**\nAdd the points from the first interval and the second interval together:\nTotal Points = Points (First 20 mins) + Points (Second 20 mins)\nTotal Points = $4 + 5 = 9$\n\n#### 9",
+  "pred": 9.0,
+  "gold": 9.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find out how much Terry spends on yogurt over 30 days, we can break the problem down into these steps:\n\n**Step 1: Calculate the total number of yogurts Terry eats in 30 days.**\nTerry eats 2 yogurts per day.\n$$2 \\text{ yogurts/day} \\times 30 \\text{ days} = 60 \\text{ yogurts}$$\n\n**Step 2: Determine the cost per single yogurt.**\nThe sale price is 4 yogurts for $\\$5.00$.\n$$\\text{Cost per yogurt} = \\frac{\\$5.00}{4} = \\$1.25$$\n\n**Step 3: Calculate the total cost for 60 yogurts.**\nNow, multiply the total number of yogurts by the cost per yogurt.\n$$60 \\text{ yogurts} \\times \\$1.25/\\text{yogurt} = \\$75.00$$\n\nAlternatively, you can calculate how many \"deals\" (4-packs) he needs:\n$$60 \\text{ yogurts} / 4 \\text{ yogurts per deal} = 15 \\text{ deals}$$\n$$15 \\text{ deals} \\times \\$5.00/\\text{deal} = \\$75.00$$\n\nBoth methods yield the same result.\n\n#### 75.00",
+  "pred": 75.0,
+  "gold": 75.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find out how many Lego sets John still has, let's break down the information given in the problem:\n\n1.  **Initial Inventory**: John starts with **13** Lego sets.\n2.  **The Action**: The problem states that John plans to \"sell **all** his toys.\"\n3.  **The Result**: Since he sells *all* of them, the number of Lego sets remaining in his possession is zero.\n\nThe details about the money earned ($15 \\times 13 = \\$195$), the money spent on video games ($8 \\times \\$20 = \\$160$), and the remaining cash ($\\$5$) are relevant for calculating his profit or total budget, but they do not affect the count of the physical Lego sets he owns after the sale. If he sold all of them, he has none left.\n\nCalculation:\n$$ \\text{Initial Sets} - \\text{Sets Sold} = \\text{Remaining Sets} $$\n$$ 13 - 13 = 0 $$\n\n#### 0",
+  "pred": 0.0,
+  "gold": 2.0,
+  "correct": false,
+  "has_format": true
+ },
+ {
+  "raw": "To find John's running speed, we need to determine the total distance he runs and the total time he spends running, then divide the distance by the time.\n\n**Step 1: Calculate the distance run on the first day.**\nThe problem states John runs 3 hours on the first day. However, it does not give his speed yet. Let's look at the total distance constraint first to see if we can deduce the daily distances directly.\nTotal distance = 60 miles.\nTotal days = 3.\n\nLet $d_1$ be the distance on day 1.\nLet $d_2$ be the distance on day 2.\nLet $d_3$ be the distance on day 3.\n\nWe know:\n$d_1 + d_2 + d_3 = 60$ miles.\n\n**Step 2: Analyze the time constraints.**\nTime on day 1 ($t_1$) = 3 hours.\nTime on day 2 ($t_2$) = \"half as much\" as the first day = $3 / 2 = 1.5$ hours.\nTime on day 3 ($t_3$) = \"half as much\" as the first day = $3 / 2 = 1.5$ hours.\n\nTotal time ($T$) = $t_1 + t_2 + t_3 = 3 + 1.5 + 1.5 = 6$ hours.\n\n**Step 3: Determine the assumption about speed.**\nThe question asks \"How fast does he run?\", implying a constant speed throughout the week. If his speed varies, the problem is unsolvable with the given information. Therefore, we assume John runs at a constant speed ($v$) for all three days.\n\n**Step 4: Set up the equation using Distance = Speed $\\times$ Time.**\nTotal Distance = Speed $\\times$ Total Time\n$60 \\text{ miles} = v \\times 6 \\text{ hours}$\n\n**Step 5: Solve for Speed ($v$).**\n$v = 60 / 6$\n$v = 10$ miles per hour.\n\nLet's double-check the distances per day with this speed:\nDay 1: $10 \\text{ mph} \\times 3 \\text{ hours} = 30$ miles.\nDay 2: $10 \\text{ mph} \\times 1.5 \\text{ hours} = 15$ miles.\nDay 3: $10 \\text{ mph} \\times 1.5 \\text{ hours} = 15$ miles.\nTotal Distance: $30 + 15 + 15 = 60$ miles. This matches the problem statement.\n\n#### 10",
+  "pred": 10.0,
+  "gold": 10.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total distance Dana travels, we need to determine her walking speed, her running speed, and then calculate the distance covered during the specific time intervals allocated for each activity.\n\n**Step 1: Determine Dana's walking speed.**\nWe are given the following relationships:\n1.  Running speed ($v_{run}$) is 4 times the walking speed ($v_{walk}$): $v_{run} = 4 \\times v_{walk}$.\n2.  Skipping speed ($v_{skip}$) is half the running speed: $v_{skip} = \\frac{1}{2} \\times v_{run}$.\n3.  The skipping speed is 3 miles per hour: $v_{skip} = 3$ mph.\n\nFirst, let's find the running speed using the skipping speed:\n$$3 = \\frac{1}{2} \\times v_{run}$$\n$$v_{run} = 3 \\times 2 = 6 \\text{ mph}$$\n\nNext, let's find the walking speed using the running speed:\n$$6 = 4 \\times v_{walk}$$\n$$v_{walk} = \\frac{6}{4} = 1.5 \\text{ mph}$$\n\nSo, Dana walks at **1.5 mph** and runs at **6 mph**.\n\n**Step 2: Determine the time spent on each activity.**\nThe total time available is 6 hours.\n*   Time spent running ($t_{run}$) is one-third of the total time:\n    $$t_{run} = \\frac{1}{3} \\times 6 \\text{ hours} = 2 \\text{ hours}$$\n*   Time spent walking ($t_{walk}$) is two-thirds of the total time:\n    $$t_{walk} = \\frac{2}{3} \\times 6 \\text{ hours} = 4 \\text{ hours}$$\n\n**Step 3: Calculate the distance traveled for each activity.**\nDistance is calculated as $\\text{Speed} \\times \\text{Time}$.\n\n*   Distance running ($d_{run}$):\n    $$d_{run} = 6 \\text{ mph} \\times 2 \\text{ hours} = 12 \\text{ miles}$$\n\n*   Distance walking ($d_{walk}$):\n    $$d_{walk} = 1.5 \\text{ mph} \\times 4 \\text{ hours} = 6 \\text{ miles}$$\n\n**Step 4: Calculate the total distance.**\nTotal distance = Distance running + Distance walking\n$$\\text{Total Distance} = 12 + 6 = 18 \\text{ miles}$$\n\n#### 18",
+  "pred": 18.0,
+  "gold": 18.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the age of Brandon's iPhone, let's break down the information given step by step:\n\n1.  **Determine Suzy's iPhone age:**\n    The problem states that Suzy's iPhone is 1 year old.\n    $$ \\text{Suzy's Age} = 1 $$\n\n2.  **Determine Ben's iPhone age:**\n    The problem states that Ben's iPhone is \"two times older than\" Suzy's iPhone. In standard mathematical word problems of this type, \"two times older than\" is interpreted as \"two times the age of\" (i.e., $2 \\times$).\n    $$ \\text{Ben's Age} = 2 \\times \\text{Suzy's Age} $$\n    $$ \\text{Ben's Age} = 2 \\times 1 = 2 $$\n\n3.  **Determine Brandon's iPhone age:**\n    The problem states that Brandon's iPhone is four times as old as Ben's iPhone.\n    $$ \\text{Brandon's Age} = 4 \\times \\text{Ben's Age} $$\n    $$ \\text{Brandon's Age} = 4 \\times 2 = 8 $$\n\nSo, Brandon's iPhone is 8 years old.\n\n#### 8",
+  "pred": 8.0,
+  "gold": 8.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To solve this problem, we need to determine the maximum distance Polly can stand from the dragon while still hitting it with the javelin, given the specific conditions regarding the sapphire gemstone.\n\n**Step 1: Determine the base throwing distance of the javelin.**\nThe problem states that without the gemstone, Polly can throw the javelin a distance of 400 feet.\n*   Base Distance = 400 feet.\n\n**Step 2: Calculate the throwing distance with the gemstone.**\nThe problem states that when holding the sapphire gemstone, Polly can throw the javelin \"three times farther\" than when not holding it.\n*   Distance with Gemstone = $3 \\times \\text{Base Distance}$\n*   Distance with Gemstone = $3 \\times 400 \\text{ feet} = 1200 \\text{ feet}$.\n\n**Step 3: Determine the dragon's reach.**\nThe dragon breathes fire upon anything within a distance of 1000 feet.\n*   Dragon's Reach = 1000 feet.\n\n**Step 4: Calculate the distance outside the dragon's reach.**\nWe need to find how far *outside* the reach Polly can stand. This is the difference between the maximum throwing distance (with the gemstone) and the dragon's fire reach.\n*   Distance Outside Reach = $\\text{Distance with Gemstone} - \\text{Dragon's Reach}$\n*   Distance Outside Reach = $1200 \\text{ feet} - 1000 \\text{ feet} = 200 \\text{ feet}$.\n\nPolly can stand 200 feet outside the range of the dragon's flames and still hit the dragon.\n\n#### 200",
+  "pred": 200.0,
+  "gold": 200.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the number of pieces taken by the guests, we can follow these steps:\n\n1.  **Calculate the total number of pie pieces initially available:**\n    Grandma Jones baked 5 pies.\n    Each pie was cut into 8 pieces.\n    Total pieces = $5 \\text{ pies} \\times 8 \\text{ pieces/pie} = 40 \\text{ pieces}$.\n\n2.  **Identify the number of pieces remaining:**\n    The problem states that 14 pieces were left over at the end of the evening.\n\n3.  **Calculate the number of pieces taken:**\n    Subtract the remaining pieces from the total initial pieces.\n    Pieces taken = $\\text{Total pieces} - \\text{Remaining pieces}$\n    Pieces taken = $40 - 14 = 26$.\n\n#### 26",
+  "pred": 26.0,
+  "gold": 26.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To solve this problem, we need to determine how many calories are available from the chips and then convert that amount into grams based on the serving size.\n\n**Step 1: Calculate the remaining calorie budget.**\nYour daily target is 2000 calories, and you have already consumed 1800 calories.\n$$ \\text{Remaining Calories} = 2000 - 1800 = 200 \\text{ calories} $$\n\n**Step 2: Determine the calories per gram of chips.**\nWe know that one serving contains 250 calories.\nThe problem states there are 5 servings in a 300g bag.\nFirst, let's find the total weight of one serving:\n$$ \\text{Weight per serving} = \\frac{\\text{Total Bag Weight}}{\\text{Number of Servings}} = \\frac{300 \\text{ g}}{5} = 60 \\text{ g} $$\n\nNow, we can calculate the calorie density (calories per gram):\n$$ \\text{Calories per gram} = \\frac{\\text{Calories per serving}}{\\text{Weight per serving}} = \\frac{250 \\text{ cal}}{60 \\text{ g}} = \\frac{25}{6} \\approx 4.167 \\text{ cal/g} $$\n\nAlternatively, we can set up a proportion directly without calculating the intermediate density:\n$$ \\frac{250 \\text{ cal}}{60 \\text{ g}} = \\frac{200 \\text{ cal}}{x \\text{ g}} $$\n\n**Step 3: Calculate the grams allowed.**\nUsing the proportion:\n$$ x = \\frac{200 \\text{ cal} \\times 60 \\text{ g}}{250 \\text{ cal}} $$\n$$ x = \\frac{12000}{250} $$\n$$ x = \\frac{1200}{25} $$\n$$ x = 48 $$\n\nSo, you can eat 48 grams of chips.\n\n#### 48",
+  "pred": 48.0,
+  "gold": 48.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find Charlie's net profit, we need to calculate the total revenue from selling the candles and subtract the total cost of supplies used to make them.\n\n**Step 1: Determine the number of pounds of beeswax needed.**\nCharlie makes 10 candles per pound of beeswax. He wants to make and sell 20 candles.\n$$ \\text{Pounds of beeswax} = \\frac{\\text{Total candles}}{\\text{Candles per pound}} $$\n$$ \\text{Pounds of beeswax} = \\frac{20}{10} = 2 \\text{ pounds} $$\n\n**Step 2: Calculate the total cost of supplies.**\nThe cost for one pound of beeswax and wicks is $10.00. Since he needs 2 pounds:\n$$ \\text{Total Cost} = \\text{Pounds of beeswax} \\times \\text{Cost per pound} $$\n$$ \\text{Total Cost} = 2 \\times \\$10.00 = \\$20.00 $$\n\n**Step 3: Calculate the total revenue.**\nHe sells each candle for $2.00 and sells 20 candles.\n$$ \\text{Total Revenue} = \\text{Number of candles} \\times \\text{Price per candle} $$\n$$ \\text{Total Revenue} = 20 \\times \\$2.00 = \\$40.00 $$\n\n**Step 4: Calculate the net profit.**\nNet profit is the total revenue minus the total cost.\n$$ \\text{Net Profit} = \\text{Total Revenue} - \\text{Total Cost} $$\n$$ \\text{Net Profit} = \\$40.00 - \\$20.00 = \\$20.00 $$\n\n#### 20",
+  "pred": 20.0,
+  "gold": 20.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total number of hours Meredith spent writing articles, we need to determine the number of articles written each day and then multiply by the time it takes to write one article.\n\n**Step 1: Determine the number of articles written on Monday.**\nThe problem states that Meredith wrote 5 articles on Monday.\n*   Monday articles = 5\n\n**Step 2: Determine the number of articles written on Tuesday.**\nShe wrote $2/5$ times more articles on Tuesday than on Monday.\nFirst, calculate $2/5$ of Monday's articles:\n$$5 \\times \\frac{2}{5} = 2$$\n\"2/5 times more\" means we add this amount to the original amount:\n$$5 + 2 = 7$$\n*   Tuesday articles = 7\n\n**Step 3: Determine the number of articles written on Wednesday.**\nShe wrote twice the number of articles she wrote on Tuesday.\n$$7 \\times 2 = 14$$\n*   Wednesday articles = 14\n\n**Step 4: Calculate the total number of articles written over the three days.**\n$$\\text{Total articles} = \\text{Monday} + \\text{Tuesday} + \\text{Wednesday}$$\n$$\\text{Total articles} = 5 + 7 + 14 = 26$$\n\n**Step 5: Calculate the total hours spent.**\nEach article takes an average of 4 hours to research and write.\n$$\\text{Total hours} = \\text{Total articles} \\times 4$$\n$$\\text{Total hours} = 26 \\times 4 = 104$$\n\n#### 104",
+  "pred": 104.0,
+  "gold": 104.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the number of Post-it notes in the package Candice purchased, let's break down the information given:\n\n1.  **Initial amount**: Candice started with 80 Post-it notes.\n2.  **Usage at work**: She placed one note on each of 220 cups of coffee. So, she used 220 notes.\n3.  **Remaining amount**: After using the notes and purchasing a new package, she had 23 notes left.\n4.  **Unknown**: Let $x$ be the number of notes in the package she bought.\n\nWe can set up an equation to represent the total number of notes she had throughout the day:\n$$ \\text{Initial Notes} + \\text{Notes Purchased} - \\text{Notes Used} = \\text{Remaining Notes} $$\n\nSubstitute the known values into the equation:\n$$ 80 + x - 220 = 23 $$\n\nNow, solve for $x$:\n\nStep 1: Combine the initial notes and the used notes.\n$$ 80 - 220 = -140 $$\nSo the equation becomes:\n$$ x - 140 = 23 $$\n\nStep 2: Isolate $x$ by adding 140 to both sides of the equation.\n$$ x = 23 + 140 $$\n$$ x = 163 $$\n\nCandice purchased a package containing 163 Post-it notes.\n\n#### 163",
+  "pred": 163.0,
+  "gold": 163.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "Here is the step-by-step solution:\n\n**Step 1: Determine the cost of a blue tie.**\nThe problem states that the blue ties cost $40 each.\nCost of blue tie = $40.\n\n**Step 2: Calculate the cost of a red tie.**\nThe red ties cost 50% more than the blue ties.\nIncrease amount = $40 \\times 0.50 = $20$.\nCost of red tie = $40 + $20 = $60$.\n\n**Step 3: Determine the number of blue ties purchased.**\nJohn spent $200 on blue ties, and each blue tie costs $40.\nNumber of blue ties = $\\frac{\\text{Total spent on blue}}{\\text{Cost per blue tie}} = \\frac{200}{40} = 5$.\n\n**Step 4: Determine the number of red ties purchased.**\nJohn buys twice as many red ties as blue ties.\nNumber of red ties = $2 \\times 5 = 10$.\n\n**Step 5: Calculate the total amount spent on red ties.**\nTotal spent on red ties = $\\text{Number of red ties} \\times \\text{Cost per red tie}$.\nTotal spent on red ties = $10 \\times 60 = 600$.\n\n**Step 6: Calculate the total amount spent on all ties.**\nTotal spent = $\\text{Spent on blue ties} + \\text{Spent on red ties}$.\nTotal spent = $200 + 600 = 800$.\n\n#### 800",
+  "pred": 800.0,
+  "gold": 800.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the number of pieces Tracy obtained, we need to ensure the units for the total length and the piece length are consistent.\n\n**Step 1: Convert the total length of the wire into inches.**\nThe total length of the wire is given as 4 feet. Since there are 12 inches in 1 foot, we multiply the number of feet by 12.\n$$4 \\text{ feet} \\times 12 \\text{ inches/foot} = 48 \\text{ inches}$$\n\n**Step 2: Divide the total length by the length of each piece.**\nThe wire is cut into pieces that are 6 inches long. We divide the total length in inches (48) by the length of one piece (6).\n$$48 \\text{ inches} \\div 6 \\text{ inches/piece} = 8 \\text{ pieces}$$\n\nTracy obtained 8 pieces of wire.\n\n#### 8",
+  "pred": 8.0,
+  "gold": 8.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": "To find the total number of unoccupied units in the building, we can follow these steps:\n\n**Step 1: Calculate the total number of units in the building.**\nThe building has 15 floors, and each floor contains 8 units.\n$$ \\text{Total units} = 15 \\text{ floors} \\times 8 \\text{ units/floor} = 120 \\text{ units} $$\n\n**Step 2: Determine the fraction of unoccupied units.**\nWe are given that $3/4$ of the building is occupied. Therefore, the remaining fraction is unoccupied.\n$$ \\text{Fraction unoccupied} = 1 - \\frac{3}{4} = \\frac{1}{4} $$\n\n**Step 3: Calculate the number of unoccupied units.**\nMultiply the total number of units by the fraction that is unoccupied.\n$$ \\text{Unoccupied units} = 120 \\times \\frac{1}{4} = 30 $$\n\nAlternatively, we could calculate the number of occupied units first ($120 \\times \\frac{3}{4} = 90$) and subtract that from the total ($120 - 90 = 30$). Both methods yield the same result.\n\n#### 30",
+  "pred": 30.0,
+  "gold": 30.0,
+  "correct": true,
+  "has_format": true
+ }
+]

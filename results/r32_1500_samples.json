@@ -1,0 +1,352 @@
+[
+ {
+  "raw": " She uses 3 + 4 = <<3+4=7>>7 eggs for herself.\nSo she has 16 - 7 = <<16-7=9>>9 eggs left to sell.\nThus, she makes 9 * $2 = $<<9*2=18>>18 every day at the farmers' market.\n#### 18",
+  "pred": 18.0,
+  "gold": 18.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " It takes 2/2=<<2/2=1>>1 bolt of white fiber\nSo in total it takes 2+1=<<2+1=3>>3 bolts\n#### 3",
+  "pred": 3.0,
+  "gold": 3.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " The value of the house increased by 80000*.15=$<<80000*.15=12000>>12000\nThe new value of the house is 80000+12000=$<<80000+12000=92000>>92000\nHe spent 80000+50000=$<<80000+50000=130000>>130000\nHe lost 130000-92000=$<<130000-92000=38000>>38000\n#### -38000",
+  "pred": -38000.0,
+  "gold": 70000.0,
+  "correct": false,
+  "has_format": true
+ },
+ {
+  "raw": " He runs 3 sprints 3 times a week so that's 3*3=<<3*3=9>>9 sprints\nHe runs 60 meters each sprint and he runs 9 sprints so that's 60*9=<<60*9=540>>540 meters\n#### 540",
+  "pred": 540.0,
+  "gold": 540.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " Wendi's chickens eat 3 cups of feed per chicken per day, so her flock of 20 chickens eats 3*20=<<3*20=60>>60 cups of feed per day.\nIn the morning and afternoon, Wendi has already given her chickens 15+25=<<15+25=40>>40 cups of feed.\nShe needs to give her chickens 60-40=<<60-40=20>>20 cups of feed in the final meal of the day.\n#### 20",
+  "pred": 20.0,
+  "gold": 20.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " The second glass costs 5 * 0.6 = $<<5*0.6=3>>3.\nSo, for two glasses, Kylar needs to pay 5 + 3 = $<<5+3=8>>8.\nSince he wants to buy 16 glasses, he needs to pay 8 * (16 / 2) = $<<8*(16/2)=128>>128.\n#### 128",
+  "pred": 128.0,
+  "gold": 64.0,
+  "correct": false,
+  "has_format": true
+ },
+ {
+  "raw": " If Seattle has 20 sheep, Charleston has 4*20 = <<4*20=80>>80 sheep.\nToulouse has twice as many sheep as Charleston, a total of 2*80 = <<2*80=160>>160 sheep.\nTogether, the three cities have 160+80+20 = <<160+80+20=260>>260 sheep.\n#### 260",
+  "pred": 260.0,
+  "gold": 260.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " The download is 40/100*200 = <<40/100*200=80>>80 GB when the restart happens.\nSo the download is 200-80 = <<200-80=120>>120 GB when the download is complete.\nThe download takes 120/2 = <<120/2=60>>60 minutes.\nThe total time is 60+20 = <<60+20=80>>80 minutes.\n#### 80",
+  "pred": 80.0,
+  "gold": 160.0,
+  "correct": false,
+  "has_format": true
+ },
+ {
+  "raw": " He drives 3*60=<<3*60=180>>180 miles away from home.\nHe spends 2 hours in standstill traffic, so he doesn't move.\nHe drives 30*.5=<<30*.5=15>>15 miles.\nHe drives 80*1.5=<<80*1.5=120>>120 miles.\nSo he is 180-15-120=<<180-15-120=45>>45 miles from home.\n#### 45",
+  "pred": 45.0,
+  "gold": 45.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " Eliza's overtime pay per hour is 1.2 * $10 = $<<1.2*10=12>>12.\nShe worked 45 - 40 = <<45-40=5>>5 hours overtime.\nSo, her overtime pay is 5 * $12 = $<<5*12=60>>60.\nHer regular pay is 40 * $10 = $<<40*10=400>>400.\nTherefore, her total earnings for the week is $400 + $60 = $<<400+60=460>>460.\n#### 460",
+  "pred": 460.0,
+  "gold": 460.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " The number of downloads in the second month was 60*3=<<60*3=180>>180\nThe number of downloads in the third month was 180*.3=<<180*.3=54>>54\nThe total number of downloads in the third month was 180-54=<<180-54=126>>126\nThe total number of downloads over the three months was 60+180+126=<<60+180+126=366>>366\n#### 366",
+  "pred": 366.0,
+  "gold": 366.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " The cost of the donuts was 3 x $68 = $<<3*68=204>>204.\nThe cost of the mini cupcakes was 2 x $80 = $<<2*80=160>>160.\nThe cost of the mini cheesecakes was 6 x $55 = $<<6*55=330>>330.\nThe total cost was $204 + $160 + $330 = $<<204+160+330=694>>694.\n#### 694",
+  "pred": 694.0,
+  "gold": 694.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " He makes 7 * 1.5 = $<<7*1.5=10.5>>10.5 a year from selling lemons.\nSo he makes 10.5 - 3 = $<<10.5-3=7.5>>7.5 a year after expenses.\nSo it will take 90 / 7.5 = <<90/7.5=12>>12 years before he starts earning money on the lemon tree.\n#### 12",
+  "pred": 12.0,
+  "gold": 13.0,
+  "correct": false,
+  "has_format": true
+ },
+ {
+  "raw": " Let x be the number of vacuum cleaners Melanie started with.\nShe sold x/3 at the green house, so she had x - x/3 = 2x/3 left.\nShe sold 2 more to the red house, so she had 2x/3 - 2 = (2x-6)/3 left.\nShe sold half of what was left at the orange house, so she had (2x-6)/3 / 2 = (2x-6)/6 = (x-3)/3 left.\nWe know that she has 5 vacuum cleaners left, so (x-3)/3 = 5.\nMultiplying both sides by 3, we get x - 3 = 15.\nAdding 3 to both sides, we get x = 18.\n#### 18",
+  "pred": 18.0,
+  "gold": 18.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " 20% of 20 students enrolled in contemporary dance, a total of 20/100*20 = <<20/100*20=4>>4 students.\nThe remaining number of students is 20-4 = <<20-4=16>>16 students.\n25% of the remaining students enrolled in jazz dance, a total of 25/100*16 = <<25/100*16=4>>4 students.\nThe number of students who enrolled in hip-hop dance is 16-4 = <<16-4=12>>12 students.\nThe percentage of the entire students who enrolled in hip-hop dance is 12/20*100% = 60%\n#### 60",
+  "pred": 60.0,
+  "gold": 60.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " If the merchant chooses to buy the jewelry, the profit would be $5,000 * 2.5/100 = $<<5000*2.5/100=125>>125.\nIf the merchant chooses to buy the electronic gadgets, the profit would be $8,000 * 1.2/100 = $<<8000*1.2/100=96>>96.\nThe merchant would make a profit of $125 - $96 = $<<125-96=29>>29 if he chooses to buy the jewelry.\n#### 29",
+  "pred": 29.0,
+  "gold": 125.0,
+  "correct": false,
+  "has_format": true
+ },
+ {
+  "raw": " The trains travel 80 miles westward and 150 miles northward, for a total of 80+150 = <<80+150=230>>230 miles.\n#### 230",
+  "pred": 230.0,
+  "gold": 230.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " She earns $20/hour * 35 hours/week = $<<20*35=700>>700/week as a teacher.\nShe earns $30/hour * 15 hours/week = $<<30*15=450>>450/week as a coach.\nSo she earns $700/week + $450/week = $<<700+450=1150>>1150/week.\nSo she earns $1150/week * 50 weeks/year = $<<1150*50=57500>>57,500/year.\n#### 57500",
+  "pred": 57500.0,
+  "gold": 57500.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " She eats 3 eggs a day for 7 days a week so she eats 3*7=<<3*7=21>>21 eggs a week\nShe eats 21 eggs a week for 4 weeks so she eats 21*4=<<21*4=84>>84 eggs\nThere are 12 eggs in a dozen and she eats 84 eggs so she eats 84/12=<<84/12=7>>7 dozen eggs\n#### 7",
+  "pred": 7.0,
+  "gold": 7.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " Marissa has walked 4 + 2 = <<4+2=6>>6 miles.\nShe has 12 - 6 = <<12-6=6>>6 miles left to walk.\nShe has walked for 1 + 1 = <<1+1=2>>2 hours.\nTo walk 12 miles in 3 hours, she needs to walk at an average speed of 12 / 3 = <<12/3=4>>4 miles per hour.\nShe has walked 6 miles in 2 hours, so she has walked at an average speed of 6 / 2 = <<6/2=3>>3 miles per hour.\nShe needs to walk 4 - 3 = <<4-3=1>>1 mile per hour faster to reach her goal.\n#### 1",
+  "pred": 1.0,
+  "gold": 6.0,
+  "correct": false,
+  "has_format": true
+ },
+ {
+  "raw": " The orange drink has 10 x 2/3 = <<10*2/3=6.67>>6.67 liters of water.\nThe pineapple drink has 15 x 3/5 = <<15*3/5=9>>9 liters of water.\nThe total amount of water is 6.67 + 9 = <<6.67+9=15.67>>15.67 liters.\nThe remaining orange drink is 10 - 1 = <<10-1=9>>9 liters.\nThe remaining orange drink has 9 x 2/3 = <<9*2/3=6>>6 liters of water.\nThe total amount of water in the remaining 24 liters is 6 + 9 = <<6+9=15>>15 liters.\n#### 15",
+  "pred": 15.0,
+  "gold": 15.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " Raymond is 31-6=<<31-6=25>>25 years old.\nRaymond's son was born 25-23=<<25-23=2>>2 years ago.\n#### 2",
+  "pred": 2.0,
+  "gold": 14.0,
+  "correct": false,
+  "has_format": true
+ },
+ {
+  "raw": " Billy's first 3 customers buy 3*1=<<3*1=3>>3 DVDs.\nHis next 2 customers buy 2*2=<<2*2=4>>4 DVDs.\nIn total, Billy sold 3+4=<<3+4=7>>7 DVDs.\n#### 7",
+  "pred": 7.0,
+  "gold": 7.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " The candle burns for 5 - 1 = <<5-1=4>>4 hours.\nSo the candle will be 2 x 4 = <<2*4=8>>8 centimeters shorter.\n#### 8",
+  "pred": 8.0,
+  "gold": 8.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " Let x be the original price of the book.\nThe discount is 25/100*x = 1/4*x\nThe discounted price is x - 1/4*x = 3/4*x\nWe know that 3/4*x = 19.50\nSo x = 19.50 * 4/3 = $<<19.50*4/3=26.00>>26.00\n#### 26",
+  "pred": 26.0,
+  "gold": 26.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " The total cost of the milk is $3 x 5 = $<<3*5=15>>15.\nThe total cost of the apples is $1.50 x 4 = $<<1.5*4=6>>6.\nThe total cost of the chicken meal, milk, and apples is $12 + $15 + $6 = $<<12+15+6=33>>33.\nThe total cost of the pizza is $50 - $33 = $<<50-33=17>>17.\nThe number of boxes of pizza Marie ordered is $17 / $8.50 = <<17/8.5=2>>2.\n#### 2",
+  "pred": 2.0,
+  "gold": 2.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " Mishka spent 3 x $16.50 = $<<3*16.5=49.50>>49.50 on shorts.\nMishka spent 3 x $22.50 = $<<3*22.5=67.50>>67.50 on pants.\nMishka spent 3 x $42 = $<<3*42=126>>126 on shoes.\nIn total, Mishka spent $49.50 + $67.50 + $126 = $<<49.5+67.5+126=243>>243 on all the clothing items.\n#### 243",
+  "pred": 243.0,
+  "gold": 243.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " She eats one serving of ice cream every night for 60 days so she will eat 1*60 = <<1*60=60>>60 servings of ice cream\nShe buys cartons of ice cream with 15 servings of ice cream per carton so she will need 60/15 = <<60/15=4>>4 cartons of ice cream\nShe buys cartons of ice cream at a cost of $4.00 per carton and she needs 4 cartons so she will spend 4*4 = $<<4*4=16.00>>16.00 on ice cream\n#### 16",
+  "pred": 16.0,
+  "gold": 16.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " He traveled 60 - 15 = <<60-15=45>>45 miles before his second stop.\nSo he traveled 45 - 20 = <<45-20=25>>25 miles between his first and second stops.\n#### 25",
+  "pred": 25.0,
+  "gold": 25.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " The first pair of heels costs $33 and the second pair costs twice as much, so 2*$33 = $<<2*33=66>>66.\nTogether, the two pairs of heels cost $33 + $66 = $<<33+66=99>>99.\nThe boots cost $5 more than the two pairs of heels, so the boots cost $99 + $5 = $<<99+5=104>>104.\n#### 104",
+  "pred": 104.0,
+  "gold": 104.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " Let the ratio of Darrell's age to Allen's age be 7x and 11x respectively.\nThe total age of Darrell and Allen is 7x+11x=162\n18x=162\nx=9\nAllen's age now is 11x=11*9=<<99=99>>99\nAllen's age 10 years from now is 99+10=<<99+10=109>>109\n#### 109",
+  "pred": 109.0,
+  "gold": 109.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " The second friend guessed 80/2+20=<<80/2+20=60>>60 jelly beans.\nThe third friend guessed 80*.25+80=<<80*.25+80=100>>100 jelly beans.\nThe average guess is (80+60+100)/3=<<80+60+100=240>>240/3=<<240/3=80>>80 jelly beans.\n#### 80",
+  "pred": 80.0,
+  "gold": 80.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " He spends 10*.5=<<10*.5=5>>5 hours a day\nSo he spends 5*7=<<5*7=35>>35 hours a week\n#### 35",
+  "pred": 35.0,
+  "gold": 35.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " Let G be the number of gold coins and S be the number of silver coins.\nWe know that G + S = 110 and G = S + 30.\nSubstituting the second equation into the first equation, we get (S + 30) + S = 110.\nCombining like terms, we get 2S + 30 = 110.\nSubtracting 30 from both sides, we get 2S = 80.\nDividing both sides by 2, we get S = <<40=40>>40.\nSubstituting this value into the second equation, we get G = 40 + 30 = <<70=70>>70.\n#### 70",
+  "pred": 70.0,
+  "gold": 70.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " Half of Raymond's jewels is 40/2 = <<40/2=20>>20\nAaron has 20+5 = <<20+5=25>>25 jewels\nSiobhan has 25-2 = <<25-2=23>>23 jewels\n#### 23",
+  "pred": 23.0,
+  "gold": 23.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " In the second 20 minutes, he scores 4*.25=<<4*.25=1>>1 more point\nSo he scores 4+1=<<4+1=5>>5 points in the second 20 minutes\nSo in total he scores 4+5=<<4+5=9>>9 points\n#### 9",
+  "pred": 9.0,
+  "gold": 9.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " He eats 2 a day so that's 2*30=<<2*30=60>>60 yogurts\nThey are on sale for 4 for $5 so that's 60/4=$<<60/4=15>>15 sets\nSo he spends 15*5=$<<15*5=75>>75\n#### 75",
+  "pred": 75.0,
+  "gold": 75.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " He made 13*15=$<<13*15=195>>195\nHe spent 8*20=$<<8*20=160>>160\nSo he had 195-160=$<<195-160=35>>35\nSo he had 35-5=$<<35-5=30>>30 left after buying the video games\nSo he still has 30/15=<<30/15=2>>2 lego sets\n#### 2",
+  "pred": 2.0,
+  "gold": 2.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " He runs 3/2=<<3/2=1.5>>1.5 hours the other two days\nSo he runs 3+1.5+1.5=<<3+1.5+1.5=6>>6 hours\nSo he runs 60/6=<<60/6=10>>10 miles an hour\n#### 10",
+  "pred": 10.0,
+  "gold": 10.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " If Dana can skip at 3 miles per hour, she can run at 3*2=<<3*2=6>>6 miles per hour.\nIf she spends one-third of the time running, she spends 6/3=<<6/3=2>>2 hours running.\nIn 2 hours, she can run 2*6=<<2*6=12>>12 miles.\nIf she spends two-thirds of the time walking, she spends 6*2/3=<<6*2/3=4>>4 hours walking.\nIf she can run at a rate of speed four times faster than she can walk, she can walk at 6/4=<<6/4=1.5>>1.5 miles per hour.\nIn 4 hours, she can walk 4*1.5=<<4*1.5=6>>6 miles.\nIn total, she can travel 12+6=<<12+6=18>>18 miles.\n#### 18",
+  "pred": 18.0,
+  "gold": 18.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " If Suzy's iPhone is 1 year old, Ben's iPhone is 2*1 = <<2*1=2>>2 years old.\nBrandon's iPhone is four times as old as Ben's iPhone, so it is 4*2 = <<4*2=8>>8 years old.\n#### 8",
+  "pred": 8.0,
+  "gold": 8.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " When holding the gemstone, Polly could throw the javelin 400*3=<<400*3=1200>>1200 feet.\nThe dragon's flames could reach 1000 feet, so Polly could stand 1200-1000=<<1200-1000=200>>200 feet outside of the reach of the dragon's flames.\n#### 200",
+  "pred": 200.0,
+  "gold": 200.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " Grandma Jones baked 5 pies and cut each pie into 8 pieces, so there were 5*8=<<5*8=40>>40 pieces of pie.\nAt the end of the evening, there were 14 pieces of pie remaining, so the guests took 40-14=<<40-14=26>>26 pieces of pie.\n#### 26",
+  "pred": 26.0,
+  "gold": 26.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " You have 2000-1800 = <<2000-1800=200>>200 calories left.\nThat means you can eat 200/250 = <<200/250=0.8>>0.8 servings.\nSo you can eat 0.8*300/5 = <<0.8*300/5=48>>48 grams.\n#### 48",
+  "pred": 48.0,
+  "gold": 48.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " He needs 20/10=<<20/10=2>>2 pounds of beeswax\nSo the supplies cost 2*$10=$<<2*10=20>>20\nHe makes 20*$2=$<<20*2=40>>40\nSo his net profit is $40-$20=$<<40-20=20>>20\n#### 20",
+  "pred": 20.0,
+  "gold": 20.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " On Tuesday, Meredith wrote 5*2/5 = <<5*2/5=2>>2 more articles than she wrote on Monday.\nThe total number of articles she wrote on Tuesday is 5+2 = <<5+2=7>>7 articles.\nOn Wednesday, she wrote twice the number of articles she wrote on Tuesday, a total of 2*7 = <<2*7=14>>14 articles.\nThe total number of articles she wrote in the three days is 5+7+14 = <<5+7+14=26>>26 articles.\nIf each article takes an average of 4 hours to research and write about, she spent 26*4 = <<26*4=104>>104 hours writing articles in the three days.\n#### 104",
+  "pred": 104.0,
+  "gold": 104.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " Candice used 220 - 23 = <<220-23=197>>197 post-it notes from the package she bought.\nShe had 80 - 197 = <<80-197=-117>>-117 post-it notes remaining from her original stash.\nTherefore, the package she bought contained 117 + 80 = <<117+80=197>>197 post-it notes.\n#### 197",
+  "pred": 197.0,
+  "gold": 163.0,
+  "correct": false,
+  "has_format": true
+ },
+ {
+  "raw": " He bought 200/40=<<200/40=5>>5 blue ties\nSo he bought 5*2=<<5*2=10>>10 red ties\nThe red ties cost 40*1.5=$<<40*1.5=60>>60 each\nSo he spent 60*10=$<<60*10=600>>600 on red ties\nSo he spent 600+200=$<<600+200=800>>800 on ties\n#### 800",
+  "pred": 800.0,
+  "gold": 800.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " 1 foot = 12 inches, so 4 feet = 4 x 12 = <<4*12=48>>48 inches.\nThe wire was cut into pieces 6 inches long, so she obtained 48 / 6 = <<48/6=8>>8 pieces.\n#### 8",
+  "pred": 8.0,
+  "gold": 8.0,
+  "correct": true,
+  "has_format": true
+ },
+ {
+  "raw": " The building has 15 floors * 8 units/floor = <<15*8=120>>120 units.\nThe number of occupied units is 120 units * 3/4 = <<120*3/4=90>>90 units.\nThe number of unoccupied units is 120 units - 90 units = <<120-90=30>>30 units.\n#### 30",
+  "pred": 30.0,
+  "gold": 30.0,
+  "correct": true,
+  "has_format": true
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "name": "zeroshot_chat",
+ "base_model": "Qwen/Qwen3.5-9B",
+ "rank": 0,
+ "test_acc": 0.9438968915845337,
+ "format_rate": 0.9871114480667172,
+ "n_test": 1319,
+ "prompt": "chat template + instruction",
+ "max_tokens": 1024,
+ "loss": []
+}

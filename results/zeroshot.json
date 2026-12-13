@@ -1,0 +1,21 @@
+{
+ "name": "zeroshot",
+ "base_model": "Qwen/Qwen3.5-9B",
+ "rank": 0,
+ "args": {
+  "name": "zeroshot",
+  "rank": 0,
+  "n_train": null,
+  "n_test": null,
+  "epochs": 2,
+  "batch": 64,
+  "lr": 0.0003,
+  "max_steps": null,
+  "seed": 0
+ },
+ "loss": [],
+ "test_acc": 0.12585291887793784,
+ "format_rate": 0.004548900682335102,
+ "n_test": 1319,
+ "seconds": 56.18459415435791
+}
